@@ -205,7 +205,7 @@ function Footer() {
 
           <a
             className="footer-contact-item"
-            href="mailto:rhk@jsramconstruction.com"
+            href="mailto:contact@jsram.in"
           >
             <span className="footer-contact-icon">
               <Mail size={16} />
@@ -213,7 +213,7 @@ function Footer() {
 
             <span>
               <strong>Email Us</strong>
-              <small>rhk@jsramconstruction.com</small>
+              <small>contact@jsram.in</small>
             </span>
           </a>
 
